@@ -14,48 +14,6 @@
       "filterable": 1,
       "playerType": 1
     },
- {
-      "key": "零度4K",
-      "name": "❄️零度4K",
-      "type": 3,
-      "api": "https://gitee.com/xiaomu-07/json/raw/master/%E9%9B%B6%E5%BA%A64K(1).py",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "下饭4K",
-      "name": "❄️下饭4K",
-      "type": 3,
-      "api": "https://raw.giteeusercontent.com/xiaomu-07/json/raw/master/%E5%89%A7%E4%B8%8B%E9%A5%AD4K.py",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "AppV7Fz",
-      "name": "❄️粉猪|4K",
-      "type": 3,
-      "jar": "https://raw.gitcode.com/suixin00/1/blobs/81d7dc6d1ff76b573a55d844edbe9064879d66d2/AW.png",
-      "api": "csp_AppV7Amns",
-      "ext": "AppV7Fz"
-    },
-    {
-      "key": "剧迷TV",
-      "name": "❄️剧迷TV|PY",
-      "type": 3,
-      "api": "https://raw.giteeusercontent.com/xiaomu-07/json/raw/master/%E7%9C%8B%E5%AE%A2TV.py",
-      "ext": {
-        "CosUrl": "http://2025-1329689796.cos.ap-guangzhou.myqcloud.com/jumi1.0/app1.json"
-      }
-    },
-    {
-      "key": "JuHe",
-      "name": "❄️影探聚合|PY",
-      "type": 3,
-      "api": "https://raw.giteeusercontent.com/xiaomu-07/txt/raw/master/%E8%81%9A%E5%90%88%282%29.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
     {
       "key": "影探",
       "name": "💝影探4k",
@@ -66,61 +24,7 @@
       "filterable": 1,
       "ext": "http://cms.lyyytv.cn/api.php/app/"
     },
-   {
-      "key": "网盘",
-      "name": "❄️网盘|4K",
-      "type": 4,
-      "api": "http://101.42.104.195:7123/api/tvbox/source/2050160339265261568?token=OLFNw46CpJpG9fP2Y2zBW0tvbcLJ9Si2"
-    },
-    {
-      "key": "极影",
-      "name": "🌾吉祥如意4k",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
-    },
-    {
-      "key": "csp_app12",
-      "name": "🥇奇迹云4k",
-      "type": 1,
-      "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "csp_app152",
-      "name": "🥇电影天堂丨蓝光",
-      "type": 1,
-      "api": "http://39.105.18.5:5565/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "TW",
-      "name": "💝天卫|腾爱优B站",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://cj.tianwe.cn/api.php/provide/vod/"
-    },
-    {
-      "key": "官采",
-      "name": "💝分享官源",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js",
-      "searchable": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "ext": "https://cj.jusj.top/api.php/provide/vod/"
-    },
-    {
+      {
       "key": "csp_appys_影视1",
       "name": "🥇影视综合|解析",
       "type": 3,
@@ -183,68 +87,6 @@
       "ext": {
         "host": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/JS/maccos_config.txt",
         "key": "8R33VQSxzmCaHpEX",
-        "init": "V122",
-        "api": 2,
-        "ua": "okhttp/3.10.0"
-      }
-    },
-   {
-      "key": "聚影",
-      "name": "T聚影|PY",
-      "type": 3,
-      "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playable": 1,
-      "ext": "http://43.248.117.123:4680"
-    },
-    {
-      "key": "爱看剧",
-      "name": "爱看2k|PY",
-      "type": 3,
-      "api": "https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py",
-      "ext": "http://43.248.117.123:4680"
-    },
-    {
-      "key": "界影视",
-      "name": "界影2k|PY",
-      "type": 3,
-      "api": "http://140.210.14.201:666/yl/lib/apiv285apiv285apiv2023界影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-{
-            "key": "20",
-            "name": "4K影视|PY",
-            "type": 3,
-            "api": "https://fastlink.cokey.xyz/f/AAvgsm/4K%E5%BD%B1%E8%A7%86.py",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 1,
-            "playable": 1
-        },
-    {
-      "key": "星耀4K",
-      "name": "❄️星耀影探",
-      "type": 4,
-      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "星河",
-      "name": "星河",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/nLaNhm/get.js",
-      "ext": {
-        "host": "http://110.42.67.130:1226",
-        "key": "kj37zs29q22jk96t",
         "init": "V122",
         "api": 2,
         "ua": "okhttp/3.10.0"
